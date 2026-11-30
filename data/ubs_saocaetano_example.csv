@@ -1,0 +1,3 @@
+name,address,latitude,longitude,rapid_test,pep,condoms,source,updated_at
+UBS Demonstrativa Central,"Endereço demonstrativo", -23.6237,-46.5543,true,true,true,"Dados fictícios - não usar em produção","2026-11-30"
+UBS Demonstrativa Sul,"Endereço demonstrativo",-23.6340,-46.5730,true,false,true,"Dados fictícios - não usar em produção","2026-11-30"
